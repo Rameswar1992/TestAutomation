@@ -11,11 +11,9 @@
   ],
   "repository": {
     "type": "git",
-    "getUrl": "https://github.com/webdriverio/cucumber-boilerplate.git"
+    "getUrl": "https://github.com/Rameswar1992/TestAutomation.git"
   },
-  "bugs": {
-    "getUrl": "https://github.com/webdriverio/cucumber-boilerplate/issues"
-  },
+
   "keywords": [
     "wdio",
     "webdriver",
